@@ -1,0 +1,291 @@
+# HealthHear Project - Comprehensive .gitignore
+
+# =================================
+# Python & Jupyter
+# =================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# =================================
+# API Keys & Secrets (CRITICAL)
+# =================================
+*.env
+.env.*
+!.env.example
+secrets.json
+config/secrets.py
+**/api_keys.py
+**/tokens.txt
+.secrets/
+
+# Hugging Face tokens
+.huggingface/
+hf_token.txt
+
+# Google/Gemini API keys
+gemini_key.txt
+google_credentials.json
+
+# Ngrok auth tokens
+ngrok.yml
+.ngrok2/
+
+# =================================
+# Audio Files & Data
+# =================================
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.ogg
+*.wma
+*.mp4
+*.avi
+*.mov
+*.mkv
+audio_files/
+recordings/
+uploads/
+temp_audio/
+processed_audio/
+
+# Medical data (if any)
+medical_data/
+patient_data/
+transcripts/
+*.transcript
+
+# =================================
+# Models & Weights
+# =================================
+models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+whisper_models/
+pyannote_models/
+.cache/
+cached_models/
+
+# =================================
+# Frontend (Next.js/React)
+# =================================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/.vercel
+frontend/.env*
+frontend/*.log
+frontend/.pnpm-debug.log*
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# =================================
+# Backend & Database
+# =================================
+backend/venv/
+backend/.venv/
+backend/instance/
+backend/migrations/
+*.db
+*.sqlite
+*.sqlite3
+database.db
+medical.db
+
+# FastAPI
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =================================
+# Development & Logs
+# =================================
+*.log
+logs/
+*.out
+*.err
+debug.log
+error.log
+access.log
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+
+# =================================
+# OS & System Files
+# =================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Windows
+*.lnk
+
+# Linux
+*~
+
+# =================================
+# Temporary & Cache Files
+# =================================
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+.cache/
+cache/
+__pycache__/
+
+# =================================
+# Documentation & Testing
+# =================================
+docs/_build/
+.tox/
+.coverage
+.pytest_cache/
+.hypothesis/
+
+# =================================
+# Deployment & Production
+# =================================
+.docker/
+Dockerfile.prod
+docker-compose.prod.yml
+.kubernetes/
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Heroku
+.heroku/
+
+# AWS
+.aws/
+*.pem
+
+# =================================
+# Package Managers
+# =================================
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# conda
+.conda/
+
+# =================================
+# Medical/Healthcare Specific
+# =================================
+# HIPAA compliance - no patient data
+patient_records/
+phi_data/
+medical_recordings/
+health_data/
+clinical_notes/
+*.phi
+*.patient
+*.medical
+
+# =================================
+# AI/ML Specific
+# =================================
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+
+# TensorBoard
+runs/
+logs/tensorboard/
+
+# =================================
+# Backup Files
+# =================================
+*.bak
+*.backup
+*.old
+*~
+.backup/
+backups/
+
+# =================================
+# Custom Project Files
+# =================================
+# Add any specific files for your HealthHear project
+test_audio/
+sample_recordings/
+demo_files/
+presentation_materials/
+
+# Add this line to exclude the notebook with secrets
+healthhearv1.ipynb
+
+# Or if you want to keep it, create a clean version
+# healthhear_clean.ipynb  # version without secrets
